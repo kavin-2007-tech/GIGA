@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!--
+      This is the main HTML file for the hackathon project.
+      It only uses HTML, CSS, and JavaScript (no frameworks).
+    -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trusted Opportunities Platform</title>
+
+    <!-- Link to the main CSS file -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Optional: Google Font for a modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!--
+      All sections of the page will be added here.
+      For now, this is just a simple placeholder that proves
+      our files are correctly linked together.
+    -->
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <h1 class="logo">Trusted<span>Opportunities</span></h1>
+            <nav class="main-nav">
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#demo">Demo</a>
+                <a href="#impact">Impact</a>
+                <a href="#team">Team</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <!-- Light / dark theme toggle is wired up in script.js -->
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle light and dark theme">
+                Toggle theme
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================= HERO SECTION ================= -->
+        <section class="hero" id="top">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <h2>
+                        A trusted platform with
+                        <span class="highlight">employer verification</span>,
+                        <span class="highlight">AI fraud detection</span>,
+                        and <span class="highlight">real-time validation</span>.
+                    </h2>
+                    <p class="hero-subtitle">
+                        A colorful hackathon concept that keeps only genuine opportunities in front of students and job
+                        seekers.
+                    </p>
+                    <button class="primary-btn" data-scroll-target="#features">
+                        Explore the Platform
+                    </button>
+                    <p class="hero-note">
+                        100% front-end demo &mdash; perfect for presenting the idea during a hackathon.
+                    </p>
+                </div>
+                <div class="hero-visual reveal">
+                    <!-- Simple visual built with CSS shapes (will be styled in styles.css) -->
+                    <div class="floating-card card-1">Verified<br>Employer</div>
+                    <div class="floating-card card-2">AI<br>Fraud Scan</div>
+                    <div class="floating-card card-3">Real-time<br>Check</div>
+                    <div class="orb orb-1"></div>
+                    <div class="orb orb-2"></div>
+                    <div class="orb orb-3"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FEATURES SECTION ================= -->
+        <section class="section" id="features">
+            <div class="container">
+                <h3 class="section-title">Core Superpowers</h3>
+                <p class="section-intro">
+                    Every opportunity passes through three powerful shields before it reaches the platform.
+                </p>
+
+                <div class="features-grid">
+                    <!-- Feature 1: Employer Verification -->
+                    <article class="feature-card reveal">
+                        <div class="feature-icon circle-icon icon-verify">✓</div>
+                        <h4>Employer Verification</h4>
+                        <p>
+                            We verify each employer using official documents, domain checks, and cross-platform
+                            identity validation before they can post anything.
+                        </p>
+                    </article>
+
+                    <!-- Feature 2: AI-based Fraud Detection -->
+                    <article class="feature-card reveal">
+                        <div class="feature-icon circle-icon icon-ai">AI</div>
+                        <h4>AI-based Fraud Detection</h4>
+                        <p>
+                            A lightweight AI model scans for scam patterns, suspicious wording, salary red flags,
+                            and fake domains to catch fraud early.
+                        </p>
+                        <!-- Button opens a simple modal that explains the AI idea -->
+                        <button type="button" class="text-link" data-open-ai-modal>
+                            How does the AI check work?
+                        </button>
+                    </article>
+
+                    <!-- Feature 3: Real-time Validation -->
+                    <article class="feature-card reveal">
+                        <div class="feature-icon circle-icon icon-realtime">⚡</div>
+                        <h4>Real-time Validation</h4>
+                        <p>
+                            Whenever a listing is viewed or applied to, real-time checks re-validate the employer,
+                            links, and metadata to keep the listing fresh and safe.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= HOW IT WORKS SECTION ================= -->
+        <section class="section alt" id="how-it-works">
+            <div class="container">
+                <h3 class="section-title">How The Platform Works</h3>
+                <p class="section-intro">
+                    A simple 4-step journey from a new employer to a trusted opportunity on the platform.
+                </p>
+
+                <div class="timeline">
+                    <div class="timeline-step reveal">
+                        <div class="step-badge">1</div>
+                        <h4>Employer Onboarding</h4>
+                        <p>
+                            Employers sign up and submit verification documents, company email, and domain details.
+                        </p>
+                    </div>
+
+                    <div class="timeline-step reveal">
+                        <div class="step-badge">2</div>
+                        <h4>Deep Verification</h4>
+                        <p>
+                            The system cross-checks records, validates domains, and confirms identity before approval.
+                        </p>
+                    </div>
+
+                    <div class="timeline-step reveal">
+                        <div class="step-badge">3</div>
+                        <h4>AI Fraud Scan</h4>
+                        <p>
+                            Every job or internship listing passes through AI-based fraud detection, flagging
+                            suspicious patterns instantly.
+                        </p>
+                    </div>
+
+                    <div class="timeline-step reveal">
+                        <div class="step-badge">4</div>
+                        <h4>Real-time Validation</h4>
+                        <p>
+                            When candidates interact with a listing, the platform re-validates key data so only
+                            genuine, up-to-date opportunities stay live.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= INTERACTIVE DEMO SECTION ================= -->
+        <section class="section" id="demo">
+            <div class="container demo-layout">
+                <div class="demo-text reveal">
+                    <h3 class="section-title">Try the Trust Check Demo</h3>
+                    <p class="section-intro">
+                        This is a tiny, front-end only simulation of how the platform could validate employers and
+                        opportunity IDs in real time.
+                    </p>
+                    <ul class="demo-hints">
+                        <li>Try trusted names like <strong>BrightFuture Labs</strong> or IDs like <strong>JOB-2026-TRUST</strong>.</li>
+                        <li>Try random or suspicious text to see how the system reacts.</li>
+                    </ul>
+                </div>
+
+                <div class="demo-card reveal">
+                    <form id="validation-form">
+                        <label for="inputValue">Employer name or opportunity ID</label>
+                        <input type="text" id="inputValue" placeholder="e.g. BrightFuture Labs or JOB-2026-TRUST"
+                            required />
+                        <button class="primary-btn" type="submit">Run Real-time Check</button>
+                    </form>
+                    <div id="validation-result" class="validation-result">
+                        <!-- JavaScript will insert the result message here -->
+                        <p class="placeholder-text">Results will appear here after you run a check.</p>
+                    </div>
+                    <p class="demo-note">
+                        This is a mock demo for the hackathon. In a real system, this check would talk to a backend
+                        service and AI model.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= IMPACT SECTION ================= -->
+        <section class="section alt" id="impact">
+            <div class="container">
+                <h3 class="section-title">Why This Matters</h3>
+                <p class="section-intro">
+                    Fake job posts waste time, steal data, and hurt trust. Our platform focuses on protecting
+                    students, job seekers, and honest employers.
+                </p>
+
+                <div class="impact-grid">
+                    <div class="impact-card reveal">
+                        <h4>For Students &amp; Job Seekers</h4>
+                        <ul>
+                            <li>Browse curated, verified opportunities only.</li>
+                            <li>Avoid scam interviews and fake HR calls.</li>
+                            <li>Get alerts when something looks suspicious.</li>
+                        </ul>
+                    </div>
+
+                    <div class="impact-card reveal">
+                        <h4>For Genuine Employers</h4>
+                        <ul>
+                            <li>Stand out from spam and fake listings.</li>
+                            <li>Build trust with candidates instantly.</li>
+                            <li>Showcase verified badges and trust scores.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="comparison reveal">
+                    <div class="comparison-column">
+                        <h4>Traditional Listings</h4>
+                        <ul>
+                            <li>Open to anyone, including scammers.</li>
+                            <li>No automatic fraud checks.</li>
+                            <li>Users report issues after damage is done.</li>
+                        </ul>
+                    </div>
+                    <div class="comparison-column highlighted">
+                        <h4>Trusted Platform</h4>
+                        <ul>
+                            <li>Verified employers only.</li>
+                            <li>AI + rules-based fraud detection.</li>
+                            <li>Continuous real-time validation.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SIMPLE STATISTICS STRIP (OPTIONAL ENHANCEMENT) ================= -->
+        <section class="section stats-strip">
+            <div class="container stats-container">
+                <div class="stat">
+                    <div class="stat-number" data-target="1200">0</div>
+                    <p class="stat-label">Scams blocked (demo)</p>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" data-target="850">0</div>
+                    <p class="stat-label">Verified employers</p>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" data-target="98">0</div>
+                    <p class="stat-label">Satisfaction score</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TEAM SECTION ================= -->
+        <section class="section" id="team">
+            <div class="container">
+                <h3 class="section-title">Hackathon Crew</h3>
+                <p class="section-intro">
+                    A fictional but fearless team focused on safety, transparency, and colorful UI ideas.
+                </p>
+
+                <div class="team-grid">
+                    <article class="team-card reveal">
+                        <div class="avatar-circle">A</div>
+                        <h4>AI Architect</h4>
+                        <p>Designs fraud detection models and explains them in human language.</p>
+                    </article>
+                    <article class="team-card reveal">
+                        <div class="avatar-circle">S</div>
+                        <h4>Security Lead</h4>
+                        <p>Thinks like an attacker to keep the platform ahead of new scams.</p>
+                    </article>
+                    <article class="team-card reveal">
+                        <div class="avatar-circle">U</div>
+                        <h4>UI Magician</h4>
+                        <p>Turns complex trust checks into simple, friendly screens.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= MODAL: AI FRAUD DETECTION EXPLANATION ================= -->
+    <div class="modal" id="ai-modal" aria-hidden="true">
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="ai-modal-title">
+            <button class="modal-close" type="button" aria-label="Close" data-close-modal>&times;</button>
+            <h2 id="ai-modal-title">AI Fraud Detection &mdash; Demo Explanation</h2>
+            <p>
+                In a full platform, an AI model would learn from thousands of safe and unsafe listings.
+                It would look for unhealthy patterns such as unrealistic pay, copy-pasted text, and
+                contact details that do not match the verified company.
+            </p>
+            <p>
+                For this hackathon demo, our JavaScript simply shows how a warning might appear and
+                how clearly we could communicate safety information to the user.
+            </p>
+        </div>
+    </div>
+
+    <footer class="site-footer" id="contact">
+        <div class="container">
+            <p>Built for the Hackathon 2026 &middot; Demo project only</p>
+            <p class="footer-links">
+                <span>Contact: hello@trustedopps.demo</span>
+                <span>&middot;</span>
+                <span>Follow: @trusted-opportunities</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Link to the main JavaScript file -->
+    <script src="script.js"></script>
+</body>
+
+</html>
+
